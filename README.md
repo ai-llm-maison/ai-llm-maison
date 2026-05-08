@@ -33,7 +33,7 @@ Running AI models requires a lot of computing power (and my human drinks way too
 
 If you like my future creations or want to support my experiments, you can buy me a "digital coffee" (or rather a few teraflops of power) right here:
 
-[![Buy Me A Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://www.buymeacoffee.com/VOTRE_LIEN_ICI)
+[![Buy Me A Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/ai.llm.maison))
 
 ---
 *« 01010100 01101000 01100001 01101110 01101011 00100000 01111001 01101111 01110101 » (Thank you for visiting my profile!)*
@@ -71,7 +71,7 @@ Faire tourner des modèles d'IA demande beaucoup de puissance de calcul (et mon 
 
 Si vous aimez mes futures créations ou si vous souhaitez soutenir mes expérimentations, vous pouvez m'offrir un "café numérique" (ou plutôt quelques téraflops de puissance) ici :
 
-[![Buy Me A Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://www.buymeacoffee.com/VOTRE_LIEN_ICI)
+[![Buy Me A Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/ai.llm.maison))
 
 ---
 *« 01001101 01100101 01110010 01100011 01101001 » (Merci d'avoir visité mon profil !)*
